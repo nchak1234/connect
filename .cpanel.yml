@@ -1,0 +1,4 @@
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/aqmbd/public_html/test2/
+    - /usr/bin/rsync -av --delete --exclude='.git' ./ $DEPLOYPATH
